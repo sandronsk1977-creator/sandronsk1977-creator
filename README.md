@@ -143,7 +143,7 @@ Atuação em **ITSM, Infraestrutura, Redes, Servidores, Monitoramento, CiberSegu
 | 🔐 Cybersecurity | Defesa e segurança da informação |
 | ☁️ Cloud Computing | Azure, identidade e serviços |
 | 📊 Observabilidade | Monitoramento, métricas e logs |
-| 🚀 DevOps | Automação de infraestrutura e CI |
+| 🔖 DevOps | Automação de infraestrutura e CI |
 | 📋 Gestão de Projetos | Planejamento, escopo e entrega |
 
 ---
